@@ -10,15 +10,62 @@ body {
   font-family: 'Roboto', sans-serif;
 }
 
+nav {
+  display: grid;
+  grid-template-columns: 250px 1fr;
+  padding: 0px 22px;
+  box-sizing: border-box;
+  z-index: 99;
+  position: relative;
+}
+
 .nav-logo-container {
-  width: 25%;
   height: auto;
   padding: 10px;
 }
 
 .nav-logo {
-  width: 100%;
+  width: 120px;
   height: auto;
+}
+
+.nav-links-container {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  padding-right: 24px;
+
+}
+
+.nav-links-container ul {
+  display: flex;
+  justify-content: flex-end;
+  gap: 80px;
+  align-items: center;
+  padding: 0;
+  margin: 0;
+}
+
+.nav-links-container ul li {
+  padding: 0;
+  margin: 0;
+}
+
+.nav-links-container ul li a {
+  font-size: 20px;
+  text-transform: uppercase;
+  margin: 0;
+  padding: 0;
+  font-family: 'Roboto', sans-serif;
+  color: black;
+  transition: 0.3s ease;
+  text-decoration: none;
+}
+
+.nav-links-container ul li a:hover,
+.nav-links-container ul li a.active {
+  color: #ce66a3;
+  text-decoration: underline;
 }
 
 .nav-hamburger-container {
@@ -91,6 +138,7 @@ body {
 
 .hero-title {
   font-family: 'Italiana', serif;
+  font-weight: 900!important;
   font-size: 25px;
   color: black;
   font-weight: 500;
@@ -143,21 +191,20 @@ body {
 
 .icon-text-container {
   width: 100%;
-  height: auto;
+  height: fit-content;
   background-color: #fff2fb;
-  border: 0.5px solid #FFD4E9;
-  border-radius: 2px;
+  border-left: 5px solid #cd66a1;
   margin: 0 auto;
   margin-top: 20px;
   display: flex;
-  box-shadow: 0px 0px 8px 1px rgba(255, 212, 233, 0.75);
+  /* box-shadow: 0px 0px 8px 1px rgba(255, 212, 233, 0.75);
   -webkit-box-shadow: 0px 0px 8px 1px rgba(255, 212, 233, 0.75);
-  -moz-box-shadow: 0px 0px 8px 1px rgba(255, 212, 233, 0.75);
+  -moz-box-shadow: 0px 0px 8px 1px rgba(255, 212, 233, 0.75); */
 }
 
 .text-container {
   width: 70%;
-  height: 60px;
+  height: fit-content;
   line-height: 60px;
   padding: 10px;
   font-size: 18px;
@@ -169,6 +216,8 @@ body {
   line-height: 1.5;
   display: inline-block;
   vertical-align: middle;
+  font-size: 1.5rem;
+  margin: 0;
 }
 
 .icon-container {
@@ -178,6 +227,9 @@ body {
   color: #ce66a2;
   font-size: 30px;
   padding-right: 15px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 
 .about-container {
@@ -185,6 +237,7 @@ body {
   height: auto;
   padding-left: 8%;
   padding-right: 8%;
+  padding-top: 60px;
   padding-bottom: 20px;
 }
 
@@ -196,6 +249,12 @@ body {
   width: 100%;
   height: auto;
   padding-top: 20px;
+  font-weight: 900;
+}
+
+.contact-text-container {
+  display: grid;
+  /* grid-template-columns: 1fr 1fr; */
 }
 
 .about-container p {
@@ -270,7 +329,7 @@ body {
   background-size: cover;
   background-image: url("../img/pricelist.png");
   padding-top: 0%;
-  height: 280px;
+  height: 280px;display:flex;align-items:center;
 }
 
 .pages-hero-title {
@@ -303,6 +362,17 @@ body {
   color: #252525;
 }
 
+.about-hero-container {
+  z-index: -1;
+  margin-top: -30%;
+  width: 100%;
+  height: auto;
+  background-size: cover;
+  background-image: url("../img/retailproducts.png");
+  padding-top: 0%;
+  height: 280px;display:flex;align-items:center;
+}
+
 .contact-hero-container {
   z-index: -1;
   margin-top: -30%;
@@ -311,7 +381,7 @@ body {
   background-size: cover;
   background-image: url("../img/contact.png");
   padding-top: 0%;
-  height: 280px;
+  height: 280px;display:flex;align-items:center;
 }
 
 .contact-image-container {
@@ -351,7 +421,7 @@ body {
   background-size: cover;
   background-image: url("../img/retailproducts.png");
   padding-top: 0%;
-  height: 280px;
+  height: 280px;display:flex;align-items:center;
 }
 
 .retail-container {
@@ -389,7 +459,7 @@ body {
   background-size: cover;
   background-image: url("../img/testimonial.png");
   padding-top: 0%;
-  height: 280px;
+  height: 280px;display:flex;align-items:center;
 }
 
 .testimonial-container {
@@ -452,9 +522,6 @@ body {
 
 @media screen and (min-width: 768px) {
   .nav-logo-container {
-    width: 18%;
-    margin-left: 20px;
-    margin-top: 20px;
   }
   .nav-hamburger-container {
     width: 75%;
@@ -507,6 +574,7 @@ body {
   }
   .h2-headings {
     font-size: 25px;
+    font-weight: 900;
   }
   .about-container p {
     font-size: 16px;
@@ -542,6 +610,10 @@ body {
     font-size: 16px;
     line-height: 20px;
     padding: 20px 0px;
+  }
+  .about-hero-container {
+    height: 380px;
+    background-position: center;
   }
   .contact-hero-container {
     height: 380px;
@@ -588,17 +660,11 @@ body {
 }
 
 @media screen and (min-width: 1024px) {
-  .nav-logo {
-    width: 80%;
-    margin-left: 20px;
-  }
   .nav-logo:hover {
     cursor: pointer;
   }
   .nav-hamburger-container {
-    width: 75%;
-    margin-right: 40px;
-    margin-top: 0px;
+    display: none;
   }
   .hamburger-open {
     right: 50px;
@@ -647,6 +713,7 @@ body {
   }
   .h2-headings {
     font-size: 35px;
+    font-weight: 900;
   }
   .about-container {
     padding-bottom: 40px;
@@ -691,7 +758,7 @@ body {
     color: black;
   }
   .pricelist-hero-container {
-    height: 480px;
+    height: 720px;
   }
   .pages-hero-title {
     font-size: 55px;
@@ -705,8 +772,11 @@ body {
     font-size: 20px;
     line-height: 30px;
   }
+  .about-hero-container {
+    height: 720px;
+  }
   .contact-hero-container {
-    height: 480px;
+    height: 720px;
   }
   .contact-hero-title {
     font-size: 55px;
@@ -724,10 +794,10 @@ body {
     color: grey;
   }
   .contact-image-container img {
-    width: 60%;
+    width: 300px;
   }
   .retail-hero-container {
-    height: 480px;
+    height: 720px;
   }
   .retail-hero-title {
     font-size: 55px;
@@ -749,7 +819,7 @@ body {
     margin-bottom: 10px;
   }
   .testimonials-hero-container {
-    height: 480px;
+    height: 720px;
   }
   .testimonial-hero-title {
     font-size: 55px;
@@ -778,9 +848,6 @@ body {
 }
 
 @media screen and (min-width: 1440px) {
-  .nav-logo {
-    width: 60%;
-  }
   .hero-title {
     font-size: 50px;
   }
@@ -815,6 +882,7 @@ body {
   }
   .h2-headings {
     font-size: 40px;
+    font-weight: 900;
   }
   .about-container p {
     padding-top: 10px;
@@ -859,6 +927,9 @@ body {
     line-height: 35px;
     padding-top: 10px;
     padding-bottom: 10px;
+  }
+  .about-hero-container {
+    height: 650px;
   }
   .contact-hero-container {
     height: 650px;

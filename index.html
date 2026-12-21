@@ -19,49 +19,14 @@
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.9.1/font/bootstrap-icons.css">
     <link rel="stylesheet" href="css/styles.css">
     <link rel="icon" href="img/scissorlogo.png" alt="Scissors logo">
+    <script src="jquery-3.5.0.min.js"></script>
     <title>Instyle Mobile Hairdressing</title>
 </head>
 
 <body>
 
     <!-- NAV BAR SECTION -->
-    <nav class="navbar bg-light">
-        <div class="container-fluid">
-            <div class="nav-logo-container">
-                <a href="index.html">
-                    <img class="nav-logo" src="img/scissorlogo.png" alt="Instyle Hair Logo">
-                </a>
-            </div>
-            <div class="nav-hamburger-container">
-                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
-                    data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
-                    aria-expanded="false" aria-label="Toggle navigation">
-                    <span class="navbar-toggler-icon"></span>
-                </button>
-            </div>
-            <div class="collapse navbar-collapse" id="navbarSupportedContent">
-                <button class="navbar-toggler hamburger-open" type="button" data-bs-toggle="collapse"
-                    data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
-                    aria-expanded="false" aria-label="Toggle navigation">
-                    <span class="navbar-toggler-icon"></span>
-                </button>
-                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
-                    <li class="nav-item">
-                        <a class="nav-link active" aria-current="page" href="pricelist.html">Price List</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link active" aria-current="page" href="contactus.html">Contact</a>
-                    </li>
-                    <li class="nav-item dropdown">
-                        <a class="nav-link active" aria-current="page" href="retail.html">Retail Products</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link active" aria-current="page" href="testimonials.html">Testimonials</a>
-                    </li>
-                </ul>
-            </div>
-        </div>
-    </nav>
+    <nav></nav>
 
     <!-- HERO SECTION -->
     <div class="hero-container">
@@ -115,37 +80,33 @@
         </div>
     </div>
 
-    <!-- ABOUT TEXT SECTION  -->
-    <div class="about-container">
-        <h2 class="h2-headings">About Instyle</h2>
-        <img src="img/joandtabatha.png" alt="Jo and Tabatha Coffey">
-        <p>Hello, I am Johanna Jones, the owner/operator of Instyle Mobile Hairdressing 2003 Ltd. <br>
-            I have more than 30 years of industry experience, including 5 years with Joico International as a
-            professional hair colour educator. <br>
-            I am a fully qualified hairdresser, specialising in colouring and cutting and I am passionate about helping
-            you get, and maintain, healthy hair.<br>
-            Life is busy and we all want to look and feel 100%!<br>
-            Instyle provides great hair services conveniently to you at your business or residence in a simple and
-            relaxed fashion with a fantastic result! That's what being mobile is all about.<br>
-            I only use and retail, salon only professional products.<br>
-            Service area: Upper & Lower Hutt Central.<br>
-            (Areas outside of the listed service areas will incur a travel charge.)<br><br>
-            I look forward to styling your hair soon.</p>
+    <div class="pricelist-container">
+        <div class="contact-text-container">
+            <div>
+                <h2 class="h2-headings">Appointments:</h2>
+                <p>Please contact me to arrange your appointment time and date.<br></p>
+
+                <div class="contact-button-container">
+                    <a href="contactus.html">
+                        <button class="contact-button">Get in touch</button>
+                    </a>
+                </div>
+            </div>
+
+            <div>
+                <h2 class="h2-headings">Service Area:</h2>
+                <p>Upper & Lower Hutt Central.<br><br>
+                    <i>(Areas outside of the listed service areas will incur a travel charge.)</i>
+                </p>
+                <div class="contact-image-container">
+                    <img src="img/map.png" alt="Map of North Island with Wellington highlighted in pink">
+                </div>
+            </div>
+        </div>
     </div>
 
     <!-- FOOTER SECTION  -->
-    <div class="footer-container">
-        <p>Want to get in touch with me?</p>
-        <div class="footer-contactlinks-box">
-            <p><a href="tel:0276530462">0276530462</a></p>
-            <p><a href="mailto:instylehair03@gmail.com">instylehair03@gmail.com</a></p>
-        </div>
-        <div class="footer-contacticons-box">
-            <a href="https://www.instagram.com/instylemobilehairdressing/?hl=en&__coig_restricted=1"><i
-                    class="bi bi-instagram"></i></a>
-            <a href="https://www.linkedin.com/in/jo-jones-12a8039b"><i class="bi bi-linkedin"></i></a>
-        </div>
-    </div>
+    <footer></footer>
 
     <!-- bootstrap -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.0/dist/js/bootstrap.bundle.min.js"

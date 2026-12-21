@@ -1,0 +1,79 @@
+<style>
+@media (min-width: 1210px) {
+  .nav-links-container.collapse {
+    display: flex !important;
+  }
+  .nav-hamburger-container {
+    display: none;
+  }
+}
+
+@media (max-width: 1209.99px) {
+  .nav-links-container {
+    position: absolute;
+    left: 0;
+    top: 180px;
+    background: #ffcde9;
+    width: 100vw;
+    padding: 0;
+    margin: 0;
+    justify-content: center;
+    height: 100vh;
+    box-shadow: 0 -180px 0 0 #ffcde9, 0 240px 0 0 #ffcde9;
+  }
+  .nav-links-container ul {
+    flex-direction: column;
+  }
+  .navbar-toggler:focus {
+    box-shadow: none;
+  }
+    .nav-hamburger-container {
+        display: flex;
+        justify-content: flex-end;
+        align-items: center;
+        padding-top: 55px!important;
+    }
+}
+
+</style>
+
+
+<!-- Keep your logo untouched -->
+<div class="nav-logo-container">
+    <a href="index.html">
+        <img class="nav-logo" src="img/scissorlogo.png" alt="Instyle Hair Logo">
+    </a>
+</div>
+
+<!-- Only add 'collapse' and the ID — no 'navbar-collapse' or 'navbar-nav' -->
+<div class="nav-links-container collapse" id="mobileNavLinks">
+    <ul>
+        <li class="nav-link">
+            <a class="nav-link-a" aria-current="page" href="about.html">About</a>
+        </li>
+        <li class="nav-link">
+            <a class="nav-link-a" href="pricelist.html">Price List</a>
+        </li>
+        <li class="nav-link">
+            <a class="nav-link-a" href="contactus.html">Contact</a>
+        </li>
+        <li class="nav-link">
+            <a class="nav-link-a" href="retail.html">Retail Products</a>
+        </li>
+        <li class="nav-link">
+            <a class="nav-link-a" href="testimonials.html">Testimonials</a>
+        </li>
+    </ul>
+</div>
+<!-- Use 'navbar-light' for dark lines, or 'navbar-dark' for white lines -->
+<div class="nav-hamburger-container navbar navbar-toggler navbar-light p-0" 
+     role="button" 
+     tabindex="0"
+     data-bs-toggle="collapse" 
+     data-bs-target="#mobileNavLinks" 
+     aria-controls="mobileNavLinks" 
+     aria-expanded="false" 
+     aria-label="Toggle navigation">
+    <span class="navbar-toggler-icon"></span>
+</div>
+
